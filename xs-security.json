@@ -1,0 +1,7 @@
+{
+  "xsappname": "bp-mcp-server",
+  "tenant-mode": "dedicated",
+  "scopes": [],
+  "role-templates": [],
+  "role-collections": []
+}
